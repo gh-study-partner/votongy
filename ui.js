@@ -72,7 +72,7 @@ V.lineChart=function(data,key,fmt){
   var area='M'+x(0)+','+y(0)+' L'+pts.replace(/ /g,' L')+' L'+x(data.length-1)+','+y(0)+'Z';
   var lbl=data.map(function(d,i){return i%Math.ceil(data.length/7)===0?'<text x="'+x(i)+'" y="'+(H-8)+'" text-anchor="middle">'+esc(d.label)+'</text>':''}).join('');
   var last=data[data.length-1];
-  return '<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Trend chart"><defs><linearGradient id="lg'+key+'" x1="0" x2="0" y1="0" y2="1"><stop offset="0" style="stop-color:var(--chart)" stop-opacity=".18"/><stop offset="1" style="stop-color:var(--chart)" stop-opacity="0"/></linearGradient></defs>'+g+'<path d="'+area+'" fill="url(#lg'+key+')"/><polyline points="'+pts+'" fill="none" style="stroke:var(--chart)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="'+x(data.length-1)+'" cy="'+y(last[key])+'" r="5" fill="#F58220" stroke="#fff" stroke-width="2"/>'+lbl+'</svg>';
+  return '<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Trend chart"><defs><linearGradient id="lg'+key+'" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1456F0" stop-opacity=".3"/><stop offset="1" stop-color="#1456F0" stop-opacity="0"/></linearGradient></defs>'+g+'<path d="'+area+'" fill="url(#lg'+key+')"/><polyline points="'+pts+'" fill="none" stroke="#1456F0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="'+x(data.length-1)+'" cy="'+y(last[key])+'" r="5" fill="#FF8A1F" stroke="#fff" stroke-width="2"/>'+lbl+'</svg>';
 };
 V.barChart=function(items,fmt){
   var max=Math.max.apply(null,items.map(function(i){return i.v}).concat([1]));

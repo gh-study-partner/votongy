@@ -2,13 +2,10 @@
 
 Event voting, nominations, tickets, WhatsApp voting and role-based dashboards. No build step.
 
-## Deploy on Vercel (fixes the blank white page)
-`index.html` must sit at the **root** of the repo. This zip has no wrapper folder, so upload its contents directly.
-1. **Delete the old project files in your GitHub repo first** (the previous Next.js `package.json`, `src/`, `next.config.ts`, etc.). If they stay, Vercel keeps building the old Next.js app.
-2. Upload everything from this zip to the repo root and commit to `main`.
-3. In Vercel: Project > Settings > Build & Development: Framework Preset **Other**, leave Build Command, Output Directory and Install Command empty (`vercel.json` already sets this).
-4. Redeploy. Open the site once, then hard-refresh (Ctrl+Shift+R). On a phone that visited before, clear site data once.
-5. If the app can't start it now shows a message and a **Reset and reload** button instead of a blank page.
+## Deploy on Vercel
+1. Unzip, push the folder to GitHub (or run `vercel` from inside it).
+2. Framework preset: **Other**. Build command: none. Output directory: `./` (root).
+3. Open the URL. Phones show an **Install** button on the home page.
 
 ## Demo logins (change before going live)
 | Role | Username | Password |

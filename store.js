@@ -24,7 +24,7 @@ V.slug=function(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').rep
 V.ref=function(p){return (p||'VT')+'-'+Math.random().toString(36).slice(2,8).toUpperCase()};
 
 /* ---------- seed ---------- */
-var GRADS=[['#0B1E5B','#0B1E5B'],['#0F4C5C','#0F4C5C'],['#6B1D2A','#6B1D2A'],['#1F4D3A','#1F4D3A'],['#4A2C5A','#4A2C5A'],['#2B3A4A','#2B3A4A']];
+var GRADS=[['#22D3EE','#1456F0'],['#1456F0','#7C3AED'],['#0B1E5B','#1456F0'],['#7C3AED','#22D3EE'],['#FF8A1F','#7C3AED'],['#0891B2','#1E3A8A']];
 function names(list){return list}
 function seed(h){
   var t=$now();

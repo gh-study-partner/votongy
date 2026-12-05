@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Votongy | Vote, nominate and celebrate</title>
 <meta name="description" content="Ghana's event voting, nomination and ticketing platform. Vote with MTN MoMo, Telecel Cash, AirtelTigo Money or card.">
-<meta name="theme-color" content="#FAFAF8">
+<meta name="theme-color" content="#1456F0">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -19,14 +19,7 @@
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-<div id="shell"><div class="boot" id="boot"><img src="assets/logo.png" alt="Votongy" width="180" height="60"><div class="spin" aria-hidden="true"></div><p>Loading Votongy…</p></div></div>
-<script>
-/* never show a blank page: report any startup problem on screen */
-(function(){function show(m){var b=document.getElementById('shell');if(!b||document.getElementById('hdr'))return;b.innerHTML='<div class="boot"><img src="assets/logo.png" alt="Votongy" width="180" height="60"><p><b>Votongy could not start.</b></p><p style="max-width:420px">'+String(m).replace(/[<>&]/g,'')+'</p><button class="btn p" onclick="try{navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister()})});caches.keys().then(function(k){k.forEach(function(x){caches.delete(x)})});localStorage.clear()}catch(e){}setTimeout(function(){location.reload()},400)">Reset and reload</button></div>'}
-window.addEventListener('error',function(e){show(e.message||'Script error')});
-window.addEventListener('unhandledrejection',function(e){show(e.reason&&e.reason.message||'Startup error')});
-setTimeout(function(){if(!document.getElementById('hdr'))show('The app took too long to load. Check your connection and reload.')},6000)})();
-</script>
+<div id="shell"></div>
 <noscript><p style="padding:24px">Votongy needs JavaScript to run.</p></noscript>
 <script src="js/icons.js"></script>
 <script src="js/store.js"></script>
